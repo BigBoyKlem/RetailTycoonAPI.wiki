@@ -65,3 +65,17 @@ Sells all furniture, bulldozes all floors, walls and ceilings.
 
 
 ## WorkerType
+* `Cashier`
+* `Janitor`
+* `Restocker`
+* `Guard`
+* `Manager`
+
+***
+
+## Worker Maximums
+* Cashier `20`
+* Janitor `20`
+* Restocker `20`
+* Guard `1`
+* Manager `20`
