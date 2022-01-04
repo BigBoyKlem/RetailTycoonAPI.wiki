@@ -40,8 +40,8 @@ Upgrades the players sign to `upgradeLevel`.
 Upgrades the players parking lot to `upgradeLevel`.
 ```lua
 <void> ChangeStoreColor( <Color3> storeColor )
-Sets the stores color to `storeColor`
 ```
+Sets the stores color to `storeColor`
 ```lua
 <bool> GetStoreOpened( <void> )
 ```
