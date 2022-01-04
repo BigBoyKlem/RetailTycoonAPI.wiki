@@ -55,7 +55,4 @@ Catches any robber that is inside of the player's store.
 ```
 Sells all furniture, bulldozes all floors, walls and ceilings.
 
-# Types
-```lua
-<int> WorkerType
-```
+## WorkerType
