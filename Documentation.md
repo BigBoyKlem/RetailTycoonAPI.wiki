@@ -73,7 +73,7 @@ Sells all furniture, bulldozes all floors, walls and ceilings.
 
 ***
 
-## Worker Maximums
+## WorkerMaximums
 * Cashier `20`
 * Janitor `20`
 * Restocker `20`
