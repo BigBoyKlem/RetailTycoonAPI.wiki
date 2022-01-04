@@ -58,7 +58,6 @@ Catches any robber that is inside of the player's store.
 <void> ClearStore( <void> )
 ```
 Sells all furniture, bulldozes all floors, walls and ceilings.
-```
 
 # Types
 ```lua
