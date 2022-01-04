@@ -1,3 +1,4 @@
+# Slot Functions
 ```lua
 <void> LoadFromSlot(<int> slotNumber)
 ```
@@ -10,18 +11,22 @@ Saves the player's store to `slotNumber`.
 <void> DeleteSlot(<int> slotNumber)
 ```
 Deletes the player's save from `slotNumber`.
+
+***
+
+# Store Functions
 ```lua
-<void> ChangeTycoonName(<string> tycoonName)
+<void> ChangeStoreNae(<string> storeName)
 ```
-Sets the player's tycoon name to `tycoonName`.
+Sets the player's store name to `storeName`.
 ```lua
-<void> OpenTycoon(<void>)
+<void> OpenStore(<void>)
 ```
-Opens the player's tycoon.
+Opens the player's store.
 ```lua
-<void> CloseTycoon(<void>)
+<void> CloseStore(<void>)
 ```
-Closes the player's tycoon.
+Closes the player's Store.
 ```lua
 <void> SetWorkerAmount( <WorkerType> workerType, <int> workerAmount )
 ```
@@ -54,5 +59,9 @@ Catches any robber that is inside of the player's store.
 <void> ClearStore( <void> )
 ```
 Sells all furniture, bulldozes all floors, walls and ceilings.
+
+
+***
+
 
 ## WorkerType
