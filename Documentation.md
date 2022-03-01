@@ -1,14 +1,14 @@
 # Slot Functions
 ```lua
-<void> LoadFromSlot(<int> slotNumber)
+<void> LoadFromSlot( <int> slotNumber )
 ```
 Loads the player's store from `slotNumber`.
 ```lua
-<void> SaveToSlot(<int> slotNumber)
+<void> SaveToSlot( <int> slotNumber )
 ```
 Saves the player's store to `slotNumber`.
 ```lua
-<void> DeleteSlot(<int> slotNumber)
+<void> DeleteSlot( <int> slotNumber )
 ```
 Deletes the player's save from `slotNumber`.
 
@@ -16,7 +16,7 @@ Deletes the player's save from `slotNumber`.
 
 # Store Functions
 ```lua
-<void> ChangeStoreNae(<string> storeName)
+<void> ChangeStoreName( <string> storeName )
 ```
 Sets the player's store name to `storeName`.
 ```lua
