@@ -20,11 +20,11 @@ Deletes the player's save from `slotNumber`.
 ```
 Sets the player's store name to `storeName`.
 ```lua
-<void> OpenStore(<void>)
+<void> OpenStore( <void> )
 ```
 Opens the player's store.
 ```lua
-<void> CloseStore(<void>)
+<void> CloseStore( <void> )
 ```
 Closes the player's Store.
 ```lua
